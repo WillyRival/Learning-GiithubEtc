@@ -1,0 +1,4 @@
+Tujuan Tahun 2027
+- Buat Web Profile + Git & GIt HUb
+- Hosting Web
+- Web bebas via Laravel , Or ETC
