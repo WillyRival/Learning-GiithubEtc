@@ -1,0 +1,7 @@
+Tujuan Tahun 2027
+- Buat Web Profile + Git & GIt HUb
+  # Other People WEb
+- Hosting Web
+  # Free
+  # KlikHost ( Arternative )
+- Web bebas via Laravel , Or ETC
